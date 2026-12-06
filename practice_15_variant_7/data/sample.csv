@@ -1,0 +1,13 @@
+type;recipient;message
+EMAIL;user@example.com;Meeting moved
+SMS;+79990000000;Code 1234
+INTERNAL;u-100;Task updated
+PUSH;0123456789abcdef0123456789abcdef01234567;Новая задача
+PUSH;0123456789abcdef0123456789abcdef0123456;Короткий токен
+PUSH;0123456789abcdef0123456789abcdef012345678;Длинный токен
+PUSH;0123456789abcdef0123456789abcdef0123456z;Ошибка формата
+SMS;+12345678901234;Верхняя граница
+EMAIL;;Нет адресата
+INTERNAL;u-100;
+OTHER;u-100;Неизвестный канал
+PUSH;0123456789abcdef0123456789abcdef01234567;Новая задача
